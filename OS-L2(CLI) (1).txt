@@ -1,0 +1,150 @@
+﻿C:\Users\deybl>cd downloads
+
+
+C:\Users\deybl\Downloads>md OS-L2
+
+
+C:\Users\deybl\Downloads>cd OS-L2
+
+
+C:\Users\deybl\Downloads\OS-L2>md "Samsung" "Apple" "Sony"
+
+
+C:\Users\deybl\Downloads\OS-L2>echo 1 > "Samsung Book.pdf"
+
+
+C:\Users\deybl\Downloads\OS-L2>echo 2 > "Apple MacBook Air.txt"
+
+
+C:\Users\deybl\Downloads\OS-L2>echo 3 > "Sony alpha.docx"
+
+
+C:\Users\deybl\Downloads\OS-L2>echo 1> User_1.txt
+
+
+C:\Users\deybl\Downloads\OS-L2>notepad User_1.txt
+
+
+C:\Users\deybl\Downloads\OS-L2>echo 1> User_2.txt
+
+
+C:\Users\deybl\Downloads\OS-L2>echo 1> User_3.txt
+
+
+C:\Users\deybl\Downloads\OS-L2>echo 1> User_4.txt
+
+
+C:\Users\deybl\Downloads\OS-L2>copy User_1.txt User_2.txt
+Overwrite User_2.txt? (Yes/No/All): Y
+        1 file(s) copied.
+
+
+C:\Users\deybl\Downloads\OS-L2>copy User_1.txt User_3.txt
+Overwrite User_3.txt? (Yes/No/All): y
+        1 file(s) copied.
+
+
+C:\Users\deybl\Downloads\OS-L2>copy User_1.txt User_4.txt
+Overwrite User_4.txt? (Yes/No/All): y
+        1 file(s) copied.
+
+
+C:\Users\deybl\Downloads\OS-L2>notepad User_2.txt
+
+
+C:\Users\deybl\Downloads\OS-L2>notepad User_3.txt
+
+
+C:\Users\deybl\Downloads\OS-L2>notepad User_4.txt
+
+
+C:\Users\deybl\Downloads\OS-L2>move User_1.txt Samsung
+        1 file(s) moved.
+
+
+C:\Users\deybl\Downloads\OS-L2>move User_2.txt Apple
+        1 file(s) moved.
+
+
+C:\Users\deybl\Downloads\OS-L2>move User_3.txt Sony
+        1 file(s) moved.
+
+
+C:\Users\deybl\Downloads\OS-L2>md Samsung\Users Samsung\"Brand Specs" Apple\Users Apple\"Brand Specs" Sony\Users Sony\"Brand Specs"
+
+
+C:\Users\deybl\Downloads\OS-L2>move "Samsung Book.pdf" Samsung\"Brand Specs"
+        1 file(s) moved.
+
+
+C:\Users\deybl\Downloads\OS-L2>move "Apple MacBook Air.txt" Apple\"Brand Specs"
+        1 file(s) moved.
+
+
+C:\Users\deybl\Downloads\OS-L2>move "Sony alpha.docx" Sony\"Brand Specs"
+        1 file(s) moved.
+
+
+C:\Users\deybl\Downloads\OS-L2>dir s*
+ Volume in drive C is Acer
+ Volume Serial Number is 6040-6033
+
+
+ Directory of C:\Users\deybl\Downloads\OS-L2
+
+
+29/09/2025  09:11 pm    <DIR>          Samsung
+29/09/2025  09:11 pm    <DIR>          Sony
+               0 File(s)              0 bytes
+               2 Dir(s)  414,601,838,592 bytes free
+
+
+C:\Users\deybl\Downloads\OS-L2>dir *.txt
+ Volume in drive C is Acer
+ Volume Serial Number is 6040-6033
+
+
+ Directory of C:\Users\deybl\Downloads\OS-L2
+
+
+29/09/2025  09:07 pm               227 User_4.txt
+               1 File(s)            227 bytes
+               0 Dir(s)  414,601,773,056 bytes free
+
+
+C:\Users\deybl\Downloads\OS-L2>if exist Samsung.pdf (echo "Deleting Now Bhie" && del Samsung.pdf) else (md Samsung\"Fold 7" && echo Samsung Galaxy Fold 7 > Samsung\"Fold 7"\Samsung.pdf)
+
+
+C:\Users\deybl\Downloads\OS-L2>tree /f
+Folder PATH listing for volume Acer
+Volume serial number is 6040-6033
+C:.
+│   User_4.txt
+│
+├───Apple
+│   │   User_2.txt
+│   │
+│   ├───Brand Specs
+│   │       Apple MacBook Air.txt
+│   │
+│   └───Users
+├───Samsung
+│   │   User_1.txt
+│   │
+│   ├───Brand Specs
+│   │       Samsung Book.pdf
+│   │
+│   ├───Fold 7
+│   │       Samsung.pdf
+│   │
+│   └───Users
+└───Sony
+    │   User_3.txt
+    │
+    ├───Brand Specs
+    │       Sony alpha.docx
+    │
+    └───Users
+
+
+C:\Users\deybl\Downloads\OS-L2>
